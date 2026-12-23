@@ -2,7 +2,7 @@
 
 **櫻花人工智慧研究室** · Independent research in AI-assisted 3D character creation and animation.
 
-[Website](https://sakura-ai-research-lab.heapedmusic6.chatgpt.site/) · [Compare two silhouettes](https://sakura-ai-research-lab.heapedmusic6.chatgpt.site/#workbench) · [Python repository](https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit) · [Download the offline kit](https://sakura-ai-research-lab.heapedmusic6.chatgpt.site/Sakura_Avatar_Kit.zip)
+[Website](https://sakura-ai-research-lab.github.io/) · [Compare two silhouettes](https://sakura-ai-research-lab.github.io/#workbench) · [Python repository](https://github.com/Sakura-AI-Research-Lab/avatar-evaluation-kit) · [Download the offline kit](https://sakura-ai-research-lab.github.io/Sakura_Avatar_Kit.zip)
 
 I started Sakura AI Research Lab after comparing three Blender models made from the same illustration. How much of the character survives a change in viewpoint, and what happens when the character starts to move?
 
